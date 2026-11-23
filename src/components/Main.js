@@ -1,6 +1,7 @@
 ﻿import './Main.css'
 
 function Main() {
+    // props
     return (
         <main>
             <h1>Введение в React</h1>
