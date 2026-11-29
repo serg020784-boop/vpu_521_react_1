@@ -1,0 +1,2 @@
+"use strict";(Array.isArray(globalThis.webpackChunkvpu_521_react_1)?globalThis.webpackChunkvpu_521_react_1:globalThis.webpackChunkvpu_521_react_1=[]).push([[488],{488(){new Set,new WeakMap}}]);
+//# sourceMappingURL=488.8ab069a0.chunk.js.map
