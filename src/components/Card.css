@@ -1,0 +1,11 @@
+.card
+{
+    width:300px;
+    height:400px;
+}
+.card>img
+{
+    width:85%;
+    height:85%;
+    object-fit:cover;
+}

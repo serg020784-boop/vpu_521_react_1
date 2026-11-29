@@ -4,6 +4,10 @@ import Nav from './components/Nav';
 import Footer from './components/Footer'; // подключаем Footer
 import Main from './components/Main'; // подкючаем Main
 
+import data from './icons/db.json'
+//import dbData from './db.json';
+
+
 // разметка атома, который вращается
 // в Nav передаем menu, назначаем под каким именем menu прилетит в компонент props (props.menu)
 
@@ -17,11 +21,14 @@ function App()
             "О компании" : "/about",
             "Контакты"   : "/contacts"
     }
+
+    let db = data.people;
+
   return (
       <div className="App">
           <Header />
           <Nav menu= { menu } />
-          <Main />
+          <Main db= { db } />
           <Footer />
       </div>
   );
