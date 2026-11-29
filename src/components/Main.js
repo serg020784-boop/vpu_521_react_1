@@ -1,6 +1,5 @@
 ﻿import './Main.css'
 import Card from './Card';
-//import dbData from './db.json';
 
 function Main(props) {
     // props
