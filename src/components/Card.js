@@ -5,8 +5,11 @@ import female from '../icons/female.png'
 function Card(props) {
     return (
         <div className='card'>
-            <img src={props.persone.photo} /><br />
-            <img className="pol" src={ props.person.pol == "male" ? male : female }/>
+            <img src={props.persone.photo} alt={`Фото ${props.persone.name} ${props.persone.surname}`} /><br />
+            <img className="pol"
+                src={props.persone.pol === "male" ? male : female}
+                alt=""
+            />
             <div className="name">{ props.persone.name }{ props.persone.surname }{ props.persone.age }</div>
             
         </div>
