@@ -1,0 +1,102 @@
+﻿/* components/Power.css */
+
+.power-page {
+    width: 100%;
+    display: block;
+    padding: 0;
+}
+
+.power-clean-window {
+    width: 100%;
+    max-width: 520px;
+    margin: 40px auto;
+    padding: 32px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+    text-align: center;
+}
+
+.power-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.back-home-btn {
+    background: transparent;
+    border: 1px solid #d0d0d0;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    color: #555;
+    transition: all 0.2s ease;
+}
+
+    .back-home-btn:hover {
+        background: #f5f5f5;
+        border-color: #aaa;
+        color: #333;
+    }
+
+.power-controls {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+    .power-controls input {
+        padding: 10px 14px;
+        border: 1px solid #d0d0d0;
+        border-radius: 8px;
+        font-size: 15px;
+        width: 120px;
+        transition: border-color 0.2s;
+    }
+
+        .power-controls input:focus {
+            outline: none;
+            border-color: #007bff;
+        }
+
+    .power-controls button {
+        padding: 10px 20px;
+        background: #28a745;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-size: 15px;
+        cursor: pointer;
+        transition: background 0.2s;
+    }
+
+        .power-controls button:hover {
+            background: #218838;
+        }
+
+.power-error {
+    margin-top: 10px;
+    padding: 10px;
+    background: #fff3f3;
+    border: 1px solid #ffcccc;
+    color: #d63031;
+    border-radius: 6px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.power-result {
+    padding: 16px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    min-height: 40px;
+    color: #333;
+    font-family: monospace;
+    font-size: 14px;
+    word-break: break-all;
+}

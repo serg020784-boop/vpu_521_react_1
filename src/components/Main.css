@@ -3,7 +3,12 @@ main{
     display:flex;
     justify-content:space-around;
     flex-wrap:wrap;
-/*    min-height:80%;*/
-/*    min-height:calc(100vh-130px-32px);*/
-/*    background-color:black;*/
+}
+
+.fibonacci-page {
+    flex: 1; /* Занимает всё оставшееся пространство */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
 }
